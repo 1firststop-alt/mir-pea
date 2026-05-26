@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{ background-color: rgba(9, 6, 23, 0.37);
+        
+    }
+    
+
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: #111827;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 20px;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 30px 10px;
+      
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      color: #38bdf8;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #cbd5e1;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #38bdf8;
+      border: none;
+      color: black;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .btn:hover {
+      background: #0ea5e9;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 10px 0;
+      border-radius: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111827;
+    }
+
+    .social-list {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.social-list li {
+  margin: 8px 0;
+}
+
+.social-list a {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-list a:hover {
+  color: white;
+}
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Our Portfolio</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h2>Hello,it's Peace & Miracle</h2>
+  <p> Web Developers & Designers</p>
+  <button class="btn" onclick="document.getElementById('projects').scrollIntoView()">View Our Work</button>
+</section>
+
+<section id="about">
+  <h2>About us</h2>
+  <div class="card">
+    <p >
+      We are a passionate web development team who loves building modern and responsive websites.
+      We enjoy working with HTML, CSS, JavaScript, and React.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">React</div>
+    <div class="card">Git & GitHub</div>
+    <div class="card">UI Design</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>School Website</h3>
+      <p>A modern school information system website.</p>
+    </div>
+
+    <div class="card">
+      <h3>Design App</h3>
+      <p>A UI design tool for creating graphics easily.</p>
+    </div>
+
+    <div class="card">
+      <h3>Login System</h3>
+      <p>Simple authentication system using React.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="card"> 
+   <section id="contact">
+  <h2>Contact Us</h2>
+
+  <div class="card">
+    <p>Email:
+      <a href="mailto:mbabazimiracle090@gmail.com">
+        mbabazimiracle090@gmail.com
+      </a>
+    </p>
+
+    <p>Phone:
+      <a href="tel:+250732486027">
+        +250 732486027
+      </a>
+    </p>
+
+    <p>WhatsApp:
+      <a href="https://wa.me/250732486027" target="_blank">
+        Chat on WhatsApp
+      </a>
+    </p>
+    <p>WhatsApp:
+      <a href="https://wa.me/250788888888" target="_blank">
+        Chat on WhatsApp
+      </a>
+    </p>
+
+    <p>GitHub:
+      <a href="https://github.com/yourusername" target="_blank">
+        github.com/yourusername
+      </a>
+    </p>
+
+    <p>LinkedIn:
+      <a href="https://linkedin.com/in/yourusername" target="_blank">
+        linkedin.com/in/yourusername
+      </a>
+    </p>
+
+   
+<p>Instagram Accounts:</p>
+
+<ul class="social-list">
+ 
+
+  <li>
+    <a href="https://instagram.com/p.e.a.ce0" target="_blank">
+      @p.e.a.ce0
+    </a>
+  </li>
+
+  <li>
+    <a href="https://instagram.com/miracle.9655" target="_blank">
+      @miracle.9655
+    </a>
+  </li>
+</ul>
+  </div>
+</section>
+   
+    <p>Email: mbabazimiracle090@gmail.com or
+         brownarlette836@gmail.com</p>
+    <p>Phone: +250 732486027 or +250 788888888</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Our Portfolio. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
